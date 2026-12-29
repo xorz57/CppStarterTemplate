@@ -1,2 +1,6 @@
-.cache/
-build/
+/build/
+/cmake-build-*/
+
+/.cache/
+
+/imgui.ini
